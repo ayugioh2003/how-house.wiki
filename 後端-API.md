@@ -5,20 +5,15 @@
 ## 摘要
 
 
-[GET] 取得所有房型
-https://challenge.thef2e.com/api/thef2e2019/stage6/rooms
+[GET] 取得所有房型 https://challenge.thef2e.com/api/thef2e2019/stage6/rooms
+[GET] 單一房型細節 https://challenge.thef2e.com/api/thef2e2019/stage6/room/{id}
+[POST] 預約房型 https://challenge.thef2e.com/api/thef2e2019/stage6/room/{id}
 
-[GET] 單一房型細節
-https://challenge.thef2e.com/api/thef2e2019/stage6/room/{id}
-
-[POST] 預約房型
 params
 - name (string): 訂房者名稱
 - tel (string): 訂房者電話
 - date[] (string): 訂房日期，格式 Y-m-d
 
-https://challenge.thef2e.com/api/thef2e2019/stage6/room/{id}
+[DELETE] 清除所有預約 https://challenge.thef2e.com/api/thef2e2019/stage6/rooms
 
-[DELETE] 清除所有預約
-https://challenge.thef2e.com/api/thef2e2019/stage6/rooms
 
