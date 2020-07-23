@@ -1,13 +1,17 @@
 ## Breakpoint 斷點
 參考 Bootstrap
 ```js
-    screens: {
-      sm: '576px', // => @media (min-width: 640px) { ... }
-      md: '768px', // => @media (min-width: 768px) { ... }
-      lg: '992px', // => @media (min-width: 1024px) { ... }
-      xl: '1100px', // => @media (min-width: 1280px) { ... }
-    },
+screens: {
+  sm: '576px', // => @media (min-width: 640px) { ... }
+  md: '768px', // => @media (min-width: 768px) { ... }
+  lg: '992px', // => @media (min-width: 1024px) { ... }
+  xl: '1100px', // => @media (min-width: 1280px) { ... }
+},
 ```
+
+## container 寬度
+參考設計稿、Bootstrap <br>
+暫時用 padding 調整寬度
 
 ## Color 顏色
 ```js
