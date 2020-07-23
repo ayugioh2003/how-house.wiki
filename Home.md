@@ -2,7 +2,7 @@ Welcome to the how-house wiki!
 
 ## 簡介
 
-根據 The F2E 活動釋出的設計稿製作的專案
+根據 The F2E 活動釋出的設計稿製作的專案 <br>
 HowHouse，最優質的訂房網站
 
 - [The F2E - 前端修練精神時光屋 | 第六關 - 旅館預約服務 資訊說明](https://challenge.thef2e.com/news/17)
