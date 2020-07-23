@@ -6,7 +6,9 @@
 
 
 [GET] 取得所有房型 https://challenge.thef2e.com/api/thef2e2019/stage6/rooms
+
 [GET] 單一房型細節 https://challenge.thef2e.com/api/thef2e2019/stage6/room/{id}
+
 [POST] 預約房型 https://challenge.thef2e.com/api/thef2e2019/stage6/room/{id}
 
 params
