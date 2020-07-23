@@ -11,10 +11,13 @@
 
 ## Color 顏色
 ```js
-primary: '#569DC3', // botton
-dark: '#2D3643', // logo, title,
-gray: '#748290', // text, border, footer
-light: '#E3E6E9',
+pirmary-light: '#E3E6E9',
+primary-gray: '#748290', // text, border, footer
+primary: '#2D3643',      // logo, title,
+primary-dark: '#2D3643', // logo, title,
+
+secondary: '#569DC3',    // botton
+
 danger: '#EA5B5B'
 ```
 
